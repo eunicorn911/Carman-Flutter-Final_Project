@@ -1,0 +1,27 @@
+name: health_symptoms_log
+description: A simple Health & Symptoms Log app
+
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  intl: ^0.20.2
+
+flutter:
+  uses-material-design: true
+  
+  # Add assets
+  assets:
+    # - assets/images/health_hero.png
+    - assets/images/doctor_avatar.png
+    # - assets/images/empty_state.png
+    # - assets/images/medical_icon.png
+
+  # Add custom fonts
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
